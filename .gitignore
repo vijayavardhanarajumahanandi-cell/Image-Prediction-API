@@ -1,0 +1,8 @@
+temp/
+dataset/
+__pycache__/
+*.pyc
+*.pth
+*.keras
+.env
+venv/
